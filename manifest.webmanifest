@@ -8,5 +8,7 @@
   "display": "standalone",
   "background_color": "#fff8f4",
   "theme_color": "#fff8f4",
-  "icons": [{"src":"./assets/logo-ruth.png","sizes":"1024x1024","type":"image/png","purpose":"any"}]
+  "icons": [
+    {"src":"./assets/apple-touch-icon-2027.png","sizes":"1254x1254","type":"image/png","purpose":"any maskable"}
+  ]
 }
