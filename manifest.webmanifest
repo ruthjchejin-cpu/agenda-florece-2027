@@ -1,0 +1,12 @@
+{
+  "name": "Agenda Florece a tu ritmo 2027",
+  "short_name": "Florece 2027",
+  "description": "Una agenda para planificar con intención, bienestar y calma.",
+  "lang": "es-ES",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff8f4",
+  "theme_color": "#fff8f4",
+  "icons": [{"src":"./assets/logo-ruth.png","sizes":"1024x1024","type":"image/png","purpose":"any"}]
+}
